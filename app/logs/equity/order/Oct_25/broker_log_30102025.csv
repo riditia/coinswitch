@@ -1,0 +1,10 @@
+errorType,errorCode,errorMessage,timestamp
+Order_Error,DH-906,Market is Closed! Want to place an offline order?,2025-10-30T21:28:38.451139
+Order_Error,DH-906,Market is Closed! Want to place an offline order?,2025-10-30T22:20:45.494903
+Invalid_Authentication,DH-901,Client ID or user generated access token is invalid or expired.,2025-10-30T23:21:28.142836
+Invalid_Authentication,DH-901,Client ID or user generated access token is invalid or expired.,2025-10-30T23:22:08.548712
+Invalid_Authentication,DH-901,Client ID or user generated access token is invalid or expired.,2025-10-30T23:51:37.851674
+Invalid_Authentication,DH-901,Client ID or user generated access token is invalid or expired.,2025-10-30T23:52:38.004560
+Invalid_Authentication,DH-901,Client ID or user generated access token is invalid or expired.,2025-10-30T23:53:34.211121
+Invalid_Authentication,DH-901,Client ID or user generated access token is invalid or expired.,2025-10-30T23:54:45.688441
+Order_Error,DH-906,Market is Closed! Want to place an offline order?,2025-10-30T23:55:52.416083

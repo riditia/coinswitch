@@ -1,0 +1,173 @@
+broker_result,timestamp
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762217340345}}",2025-11-04T06:19:00.350867
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762217645605}}",2025-11-04T06:24:05.615123
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762217695217}}",2025-11-04T06:24:55.222157
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762217782213}}",2025-11-04T06:26:22.227331
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762217984210}}",2025-11-04T06:29:44.216223
+"{'status_code': 422, 'ok': False, 'response': {'message': 'The input exchange value you provided for the field is not valid. Please check the documentation for valid values and try again'}}",2025-11-04T06:29:45.397812
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762218170737}}",2025-11-04T06:32:50.744913
+"{'status_code': 422, 'ok': False, 'response': {'message': 'The input exchange value you provided for the field is not valid. Please check the documentation for valid values and try again'}}",2025-11-04T06:32:51.810668
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762218278983}}",2025-11-04T06:34:38.986551
+"{'status_code': 401, 'ok': False, 'response': {'message': 'Invalid access'}}",2025-11-04T06:34:40.056318
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762218536022}}",2025-11-04T06:38:56.029685
+"{'status_code': 422, 'ok': False, 'response': {'message': 'Input symbol is missing'}}",2025-11-04T06:38:57.064866
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762218689283}}",2025-11-04T06:41:29.286264
+"{'status_code': 422, 'ok': False, 'response': {'message': 'Input symbol is missing'}}",2025-11-04T06:41:30.375039
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762218725553}}",2025-11-04T06:42:05.560072
+"{'status_code': 422, 'ok': False, 'response': {'message': 'Input symbol is missing'}}",2025-11-04T06:42:06.638309
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762219027946}}",2025-11-04T06:47:07.952122
+"{'status_code': 422, 'ok': False, 'response': {'message': 'Input symbol is missing'}}",2025-11-04T06:47:09.051536
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762219155400}}",2025-11-04T06:49:15.397649
+"{'status_code': 422, 'ok': False, 'response': {'message': 'Input symbol is missing'}}",2025-11-04T06:49:16.456002
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762219415140}}",2025-11-04T06:53:35.136321
+"{'status_code': 401, 'ok': False, 'response': {'message': 'Invalid access'}}",2025-11-04T06:53:36.311790
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762219543192}}",2025-11-04T06:55:43.196519
+"{'status_code': 401, 'ok': False, 'response': {'message': 'Invalid access'}}",2025-11-04T06:55:44.320117
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762219845890}}",2025-11-04T07:00:45.885758
+"{'status_code': 401, 'ok': False, 'response': {'message': 'Invalid access'}}",2025-11-04T07:00:47.282636
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762220148893}}",2025-11-04T07:05:48.949470
+"{'status_code': 401, 'ok': False, 'response': {'message': 'Invalid access'}}",2025-11-04T07:05:50.669047
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762220452571}}",2025-11-04T07:10:52.568365
+"{'status_code': 401, 'ok': False, 'response': {'message': 'Invalid access'}}",2025-11-04T07:10:54.378503
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762221519197}}",2025-11-04T07:28:39.185667
+"{'status_code': 401, 'ok': False, 'response': {'message': 'Invalid access'}}",2025-11-04T07:28:40.227425
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762221822049}}",2025-11-04T07:33:42.035354
+"{'status_code': 401, 'ok': False, 'response': {'message': 'Invalid access'}}",2025-11-04T07:33:43.424593
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762222124786}}",2025-11-04T07:38:44.774027
+"{'status_code': 401, 'ok': False, 'response': {'message': 'Invalid access'}}",2025-11-04T07:38:46.181715
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762222427801}}",2025-11-04T07:43:47.845794
+"{'status_code': 401, 'ok': False, 'response': {'message': 'Invalid access'}}",2025-11-04T07:43:49.311501
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762222730724}}",2025-11-04T07:48:50.703709
+"{'status_code': 401, 'ok': False, 'response': {'message': 'Invalid access'}}",2025-11-04T07:48:52.150444
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762223033720}}",2025-11-04T07:53:53.700159
+"{'status_code': 401, 'ok': False, 'response': {'message': 'Invalid access'}}",2025-11-04T07:53:55.120840
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762223182161}}",2025-11-04T07:56:22.144861
+"{'status_code': 401, 'ok': False, 'response': {'message': 'Invalid access'}}",2025-11-04T07:56:23.215681
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762223490851}}",2025-11-04T08:01:30.837391
+"{'status_code': 401, 'ok': False, 'response': {'message': 'Invalid access'}}",2025-11-04T08:01:32.339072
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762223794015}}",2025-11-04T08:06:33.993829
+"{'status_code': 401, 'ok': False, 'response': {'message': 'Invalid access'}}",2025-11-04T08:06:35.494714
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762224096955}}",2025-11-04T08:11:36.933561
+"{'status_code': 401, 'ok': False, 'response': {'message': 'Invalid access'}}",2025-11-04T08:11:38.448460
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762224400000}}",2025-11-04T08:16:39.986270
+"{'status_code': 401, 'ok': False, 'response': {'message': 'Invalid access'}}",2025-11-04T08:16:41.421697
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762224702852}}",2025-11-04T08:21:42.828669
+"{'status_code': 401, 'ok': False, 'response': {'message': 'Invalid access'}}",2025-11-04T08:21:44.211139
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762225005733}}",2025-11-04T08:26:45.707671
+"{'status_code': 401, 'ok': False, 'response': {'message': 'Invalid access'}}",2025-11-04T08:26:47.163292
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762225293199}}",2025-11-04T08:31:33.166177
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T08:31:34.339432
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762225425225}}",2025-11-04T08:33:45.193604
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T08:33:46.374929
+"{'statusCode': None, 'ok': False, 'response': {'error': 'can only concatenate str (not ""dict"") to str'}}",2025-11-04T08:36:48.410623
+"{'statusCode': None, 'ok': False, 'response': {'error': ""'dict' object has no attribute 'response'""}}",2025-11-04T08:38:23.455144
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762225750127}}",2025-11-04T08:39:10.097735
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T08:39:11.407472
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762226053537}}",2025-11-04T08:44:13.502522
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T08:44:15.395170
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762226190526}}",2025-11-04T08:46:30.489381
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T08:46:31.661075
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762226493656}}",2025-11-04T08:51:33.628668
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T08:51:35.754253
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762226797347}}",2025-11-04T08:56:37.314602
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T08:56:38.701737
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762227100259}}",2025-11-04T09:01:40.217350
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T09:01:41.576741
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762227402789}}",2025-11-04T09:06:42.748898
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T09:06:43.934931
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762227705520}}",2025-11-04T09:11:45.488798
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T09:11:47.058056
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762228008521}}",2025-11-04T09:16:48.473811
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T09:16:49.829415
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762228312137}}",2025-11-04T09:21:52.097612
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T09:21:53.850120
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762228615430}}",2025-11-04T09:26:55.384926
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T09:26:56.785266
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762228918325}}",2025-11-04T09:31:58.277968
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T09:31:59.727157
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762229221608}}",2025-11-04T09:37:01.560226
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T09:37:03.193223
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762266635262}}",2025-11-04T20:00:35.823004
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T20:00:37.013679
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762266937820}}",2025-11-04T20:05:38.375291
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T20:05:39.507043
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762268190824}}",2025-11-04T20:26:31.376832
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T20:26:32.515147
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762268493240}}",2025-11-04T20:31:33.803165
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T20:31:34.996671
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762268795690}}",2025-11-04T20:36:36.239698
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T20:36:37.384479
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762269098477}}",2025-11-04T20:41:39.027866
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T20:41:40.404444
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762269401156}}",2025-11-04T20:46:41.694349
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T20:46:42.981261
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762269703761}}",2025-11-04T20:51:44.299494
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T20:51:45.498565
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762270006142}}",2025-11-04T20:56:46.683850
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T20:56:47.830477
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762270308565}}",2025-11-04T21:01:49.119433
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T21:01:50.232689
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762270610816}}",2025-11-04T21:06:51.353257
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T21:06:52.526232
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762270913105}}",2025-11-04T21:11:53.637409
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T21:11:54.731264
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762271215330}}",2025-11-04T21:16:55.856702
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T21:16:57.018750
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762271518068}}",2025-11-04T21:21:58.611064
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T21:22:00.598889
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762271821408}}",2025-11-04T21:27:01.945874
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T21:27:03.091939
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762272123938}}",2025-11-04T21:32:04.473363
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T21:32:05.870133
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762272426416}}",2025-11-04T21:37:06.995878
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T21:37:08.107016
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762272728727}}",2025-11-04T21:42:09.303706
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T21:42:10.399151
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762273031031}}",2025-11-04T21:47:11.623447
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T21:47:12.751539
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762273333709}}",2025-11-04T21:52:14.277833
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T21:52:15.910065
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762273375577}}",2025-11-04T21:52:56.161404
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T21:52:57.312254
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762273525317}}",2025-11-04T21:55:25.907656
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T21:55:27.025729
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762273697466}}",2025-11-04T21:58:18.037043
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T21:58:19.168679
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762273734924}}",2025-11-04T21:58:55.518574
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T21:58:56.587421
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762274060596}}",2025-11-04T22:04:21.177473
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T22:04:22.303792
+"{'status_code': 200, 'ok': True, 'response': {'data': {'coinswitchx': ['TREE/INR', 'WAL/INR', 'XEC/INR', 'A/INR', 'GIGGLE/INR', 'GRT/INR', 'PUMP/INR', 'STRK/INR', 'ZIL/INR', 'GAS/INR', 'SCR/INR', 'AKT/INR', 'AUDIO/INR', 'MOODENG/INR', 'SOPH/INR', 'USDC/INR', 'BNB/INR', 'CAKE/INR', 'FIDA/INR', 'FUN/INR', 'JUP/INR', 'NIL/INR', 'PEAQ/INR', 'POLYX/INR', 'API3/INR', 'ACH/INR', 'APE/INR', 'CVX/INR', 'ERA/INR', 'PNUT/INR', 'POL/INR', 'SPK/INR', 'APT/INR', 'DOT/INR', 'NEXO/INR', 'THETA/INR', 'TOSHI/INR', 'WLFI/INR', 'ZBT/INR', 'FF/INR', 'NKN/INR', 'TUT/INR', 'AEVO/INR', 'GNS/INR', 'GRASS/INR', 'GRIFFAIN/INR', '2Z/INR', 'AR/INR', 'PYR/INR', 'TIA/INR', 'ATH/INR', 'EDU/INR', 'PERP/INR', 'SUN/INR', 'TURTLE/INR', 'VOXEL/INR', 'VTHO/INR', 'DOLO/INR', 'EGLD/INR', 'ENSO/INR', 'IP/INR', 'MANTA/INR', 'ONDO/INR', 'ATOM/INR', 'BANANAS31/INR', 'MTL/INR', 'VANRY/INR', 'YGG/INR', 'BIGTIME/INR', 'BABY/INR', 'MYRO/INR', 'NEIRO/INR', 'NXPC/INR', 'RLC/INR', 'AIOZ/INR', 'GNO/INR', 'ALICE/INR', 'EUL/INR', 'SYRUP/INR', '0G/INR', 'BCUT/INR', 'HOLO/INR', 'LQTY/INR', 'LA/INR', 'SHELL/INR', 'SPX/INR', 'XPL/INR', 'XRP/INR', 'BANANA/INR', 'BRETT/INR', 'COTI/INR', 'HIPPO/INR', 'NEO/INR', 'TRX/INR', 'AAVE/INR', 'FIL/INR', 'JST/INR', 'OM/INR', 'PHB/INR', 'YFI/INR', 'CELO/INR', 'MYRIA/INR', 'NOT/INR', 'UMA/INR', 'ZORA/INR', 'EIGEN/INR', 'BMT/INR', 'CATI/INR', 'DIA/INR', 'HMSTR/INR', 'LISTA/INR', 'PYTH/INR', 'REQ/INR', 'AVNT/INR', 'DRIFT/INR', 'IOST/INR', 'KSM/INR', 'SYN/INR', 'VINE/INR', 'WIF/INR', 'XVS/INR', 'ASTER/INR', 'AVAX/INR', 'COW/INR', 'DOGE/INR', 'HEMI/INR', 'ID/INR', 'VIRTUAL/INR', 'AI16Z/INR', 'CELR/INR', 'GLM/INR', 'SOMI/INR', 'PEOPLE/INR', 'RDNT/INR', 'TLM/INR', 'TRAC/INR', 'VET/INR', 'BARD/INR', 'MOG/INR', 'UNI/INR', 'USDT/INR', 'AIXBT/INR', 'BAT/INR', 'LAYER/INR', 'OP/INR', 'SKY/INR', 'ZK/INR', 'BLUR/INR', 'CETUS/INR', 'CPOOL/INR', 'DEEP/INR', 'GMX/INR', 'PENDLE/INR', 'RAY/INR', 'SKL/INR', 'BCH/INR', 'AXL/INR', 'HAEDAL/INR', 'MELANIA/INR', 'STG/INR', 'SUSHI/INR', 'TNSR/INR', 'CHILLGUY/INR', 'MIRA/INR', 'OGN/INR', 'ORCA/INR', 'USUAL/INR', 'ZKC/INR', 'ENS/INR', 'FET/INR', 'MORPHO/INR', 'MOVE/INR', 'CRV/INR', 'BICO/INR', 'MEMEFI/INR', 'XLM/INR', 'C98/INR', 'G/INR', 'METIS/INR', 'OMG/INR', 'STX/INR', 'TFUEL/INR', 'TRU/INR', 'X/INR', 'AUCTION/INR', 'BOME/INR', 'CKB/INR', 'COMP/INR', 'GIGA/INR', 'ILV/INR', 'KERNEL/INR', 'NOM/INR', 'BAND/INR', 'TST/INR', 'ACX/INR', 'MOBILE/INR', 'NPC/INR', 'PENGU/INR', 'PROVE/INR', 'TRB/INR', 'DGB/INR', 'DOGS/INR', 'ENJ/INR', 'FORM/INR', 'LPT/INR', 'MNT/INR', 'SNX/INR', 'WOO/INR', 'BERA/INR', 'CFX/INR', 'HUMA/INR', 'KAS/INR', 'BAN/INR', 'LINK/INR', 'LUNA2/INR', 'MASK/INR', 'POWR/INR', 'RED/INR', 'SUNDOG/INR', 'XAI/INR', 'JOE/INR', 'SFP/INR', 'SHIB/INR', 'TEL/INR', 'ADA/INR', 'ALT/INR', 'BONK/INR', 'CHZ/INR', 'COOKIE/INR', 'F/INR', 'KNC/INR', 'SIGN/INR', 'CYBER/INR', 'DYDX/INR', 'IMX/INR', 'ONE/INR', 'OPEN/INR', 'RPL/INR', 'STO/INR', 'TURBO/INR', '1INCH/INR', '1MBABYDOGE/INR', 'ADX/INR', 'ANIME/INR', 'AXS/INR', 'LTC/INR', 'PARTI/INR', 'PAXG/INR', 'D/INR', 'DYM/INR', 'GOAT/INR', 'ICP/INR', 'KAITO/INR', 'PONKE/INR', 'SAND/INR', 'XYO/INR', 'MITO/INR', 'NEAR/INR', 'POPCAT/INR', 'SOL/INR', 'ZRO/INR', 'LIGHT/INR', 'MEW/INR', 'MUBARAK/INR', 'PEPE/INR', 'ACT/INR', 'ARKM/INR', 'GUN/INR', 'HOME/INR', 'ORDER/INR', 'SUI/INR', 'TON/INR', 'TOWNS/INR', 'AMP/INR', 'CTSI/INR', 'GMT/INR', 'PLUME/INR', 'VVV/INR', 'ZRX/INR', 'ANKR/INR', 'DEXE/INR', 'INJ/INR', 'JASMY/INR', 'PROM/INR', 'QNT/INR', 'SSV/INR', 'VANA/INR', 'GTC/INR', 'KMNO/INR', 'MAGIC/INR', 'VRA/INR', 'WLD/INR', 'AITECH/INR', 'ETC/INR', 'FARTCOIN/INR', 'HNT/INR', 'ME/INR', 'LRC/INR', 'FLR/INR', 'GPS/INR', 'PHA/INR', 'STORJ/INR', 'ARB/INR', 'HYPE/INR', 'NEWT/INR', 'RENDER/INR', 'TAO/INR', 'XAUT/INR', 'AERGO/INR', 'HYPER/INR', 'WCT/INR', 'COQ/INR', 'HIGH/INR', 'RSR/INR', 'SAHARA/INR', 'SOLV/INR', 'SXP/INR', 'THE/INR', 'XEM/INR', 'ETH/INR', 'HBAR/INR', 'MANA/INR', 'S/INR', 'SEI/INR', 'TRUMP/INR', 'ARPA/INR', 'C/INR', 'ENA/INR', 'FLOKI/INR', 'LDO/INR', 'NMR/INR', 'SXT/INR', 'WAVES/INR', '1000CHEEMS/INR', 'EPIC/INR', 'JTO/INR', 'MAVIA/INR', 'MIGGLES/INR', 'PIXEL/INR', 'XNO/INR', 'XTZ/INR', 'AERO/INR', 'BLAST/INR', 'BTC/INR', 'CAT/INR', 'ELF/INR', 'MEME/INR', 'QKC/INR', 'RESOLV/INR', 'BB/INR', 'BIO/INR', 'FXS/INR', 'IOTX/INR', 'LINEA/INR', 'M3M3/INR', 'REN/INR', 'REZ/INR', 'DEGEN/INR', 'EDEN/INR', 'GALA/INR', 'RUNE/INR', 'SUPER/INR', 'TWT/INR', 'W/INR', 'YB/INR', 'ALGO/INR', 'CHR/INR', 'IO/INR', 'ORDI/INR', 'ASTR/INR', 'CGPT/INR', 'ETHFI/INR', 'KAIA/INR', 'SAFE/INR']}}}",2025-11-04T22:05:53.091799
+"{'status_code': 422, 'ok': False, 'response': {'message': 'Exchange or coin not supported'}}",2025-11-04T22:05:54.246050
+"{'status_code': 200, 'ok': True, 'response': {'data': {'c2c1': ['BOME/USDT', 'IOST/USDT', 'INJ/USDT', 'NMR/USDT', 'BANANA/USDT', 'HOLO/USDT', 'ETHFI/USDT', 'ARKM/USDT', 'SOLV/USDT', 'POL/USDT', 'PAXG/USDT', 'XAI/USDT', 'AVNT/USDT', 'SOL/USDC', 'ETH/BTC', 'UNI/USDT', 'AVAX/USDC', 'NEAR/BTC', 'CHR/USDT', 'INJ/USDC', 'XLM/USDT', 'APE/USDC', 'DOT/USDT', 'CRV/USDC', 'IO/USDC', 'PENGU/USDT', 'W/USDC', 'NOT/USDC', 'GMT/USDT', 'AAVE/USDT', 'XRP/BTC', 'BONK/USDT', 'ASTR/USDT', 'STORJ/USDT', 'EDU/USDT', 'LDO/USDT', 'WLD/BTC', 'SXP/USDT', 'CHZ/USDT', 'ACT/USDT', 'CFX/USDT', 'STO/USDT', 'ALGO/USDT', 'GALA/USDC', 'TON/BTC', 'C/USDT', 'LRC/USDT', 'MANTA/BTC', 'BANANAS31/USDT', 'ENA/USDC', 'ADA/USDC', 'API3/USDT', 'CTSI/USDT', 'KERNEL/USDT', 'SHIB/USDC', 'MANA/USDT', 'MUBARAK/USDT', 'NEAR/USDC', 'C98/USDT', 'ENS/USDT', 'KNC/USDT', 'VIRTUAL/USDT', 'ZK/USDC', 'APE/BTC', 'XPL/USDT', 'RENDER/USDC', 'MITO/USDT', 'ARB/USDT', 'ASTER/USDT', 'MTL/USDT', 'HIGH/USDT', 'ATOM/USDT', 'LINK/USDC', 'XNO/USDT', 'ZBT/USDT', 'RLC/USDT', 'TAO/BTC', 'TIA/USDT', 'SPK/USDT', 'TFUEL/USDT', 'SKL/USDT', 'AMP/USDT', 'TIA/BTC', 'AVAX/USDT', 'USDC/USDT', 'EPIC/USDT', 'KAITO/USDT', 'STG/USDT', 'VET/USDT', 'ANIME/USDT', 'OGN/USDT', 'SAND/BTC', 'GUN/USDT', 'ENJ/USDT', 'TST/USDT', 'QNT/USDT', 'SOL/USDT', 'XRP/USDT', 'SNX/USDT', 'OM/BTC', 'ETH/USDC', 'EIGEN/USDT', 'A/USDT', 'SEI/USDT', 'ARB/USDC', 'BIO/USDT', 'TREE/USDT', 'AR/USDC', 'AUCTION/USDT', 'LQTY/USDT', 'GAS/USDT', '1000CHEEMS/USDT', 'NXPC/USDT', 'SCR/USDT', 'TLM/USDT', 'ETH/USDT', 'AUDIO/USDT', 'JST/USDT', 'YB/USDT', 'SOMI/USDT', 'SSV/USDT', 'FIL/USDC', 'MAGIC/USDT', 'MOVE/USDT', 'LINK/BTC', 'BTC/USDT', 'IOTX/USDT', 'BTC/USDC', 'F/USDT', 'METIS/USDT', 'STRK/BTC', 'WAL/USDT', 'ALICE/USDT', 'DOT/USDC', 'SYN/USDT', 'TRU/USDT', 'WLD/USDT', 'FUN/USDT', 'PHB/USDT', 'GLM/USDT', 'AVAX/BTC', '1INCH/USDT', 'KMNO/USDT', 'SIGN/USDT', 'LINK/USDT', 'POL/USDC', 'ORCA/USDT', 'DOGE/USDC', 'ALT/USDT', 'EGLD/USDT', 'SYRUP/USDT', 'RENDER/BTC', 'HAEDAL/USDT', 'ILV/USDT', 'ZRO/USDT', 'INJ/BTC', 'NEO/USDT', 'TURTLE/USDT', 'THE/USDT', 'XVS/USDT', 'USUAL/USDT', 'SOPH/USDT', 'TIA/USDC', 'PEPE/USDC', 'FF/USDT', 'DOGE/BTC', 'ENA/USDT', 'ZK/BTC', 'ID/USDT', 'JTO/USDT', 'COOKIE/USDT', 'BAND/USDT', 'DIA/USDT', 'ADX/USDT', 'CYBER/USDT', 'ZRX/USDT', 'DYM/USDT', 'AR/BTC', 'XRP/USDC', 'PLUME/USDT', 'G/USDT', 'NIL/USDT', 'ICP/BTC', 'PHA/USDT', 'PROVE/USDT', 'GTC/USDT', 'SHELL/USDT', 'MORPHO/USDT', 'AXL/USDT', 'BMT/USDT', 'ADA/USDT', 'HBAR/USDT', 'POL/BTC', 'ERA/USDT', 'SOL/BTC', 'RENDER/USDT', 'DOT/BTC', 'AR/USDT', 'APT/BTC', 'TAO/USDC', 'BCH/USDT', 'ARB/BTC', 'ZK/USDT', 'PYTH/BTC', 'PNUT/BTC', 'PUMP/USDT', 'GALA/USDT', 'LUNA2/USDT', 'FIL/BTC', 'COW/USDT', 'BNB/BTC', 'GNS/USDT', 'ARPA/USDT', 'PENDLE/USDT', 'BERA/USDT', 'IO/BTC', 'NEAR/USDT', 'LPT/USDT', 'WLD/USDC', 'TON/USDC', 'AIXBT/USDT', 'ETC/USDT', 'UMA/USDT', 'APT/USDT', 'CGPT/USDT', 'W/BTC', 'ENSO/USDT', 'SKY/USDT', 'D/USDT', 'GNO/USDT', 'TON/USDT', 'SEI/BTC', 'ADA/BTC', 'MANTA/USDC', 'PEOPLE/USDT', 'WOO/USDT', 'HBAR/BTC', 'STX/USDT', 'RAY/USDT', 'FIL/USDT', 'ENA/BTC', 'PARTI/USDT', 'RED/USDT', 'JUP/USDT', 'RDNT/USDT', 'OP/USDT', 'WIF/USDT', 'SHIB/USDT', 'ALGO/USDC', 'TUT/USDT', 'PEPE/USDT', 'BICO/USDT', 'RUNE/USDT', 'SUN/USDT', 'MANTA/USDT', 'HYPER/USDT', 'LISTA/USDT', 'BAT/USDT', 'MEME/USDT', 'BB/USDT', 'XTZ/USDT', 'FIDA/USDT', 'TRUMP/USDT', 'WCT/USDT', 'REZ/USDT', 'PYTH/USDC', 'DGB/USDT', 'STRK/USDC', 'THETA/USDT', 'BOME/USDC', 'COMP/USDT', 'AXS/USDT', 'TAO/USDT', 'CRV/USDT', 'KSM/USDT', 'PIXEL/USDT', 'ALGO/BTC', 'REQ/USDT', 'GRT/USDT', 'MIRA/USDT', 'VTHO/USDT', 'ICP/USDT', 'COTI/USDT', '1MBABYDOGE/USDT', 'BARD/USDT', 'PYTH/USDT', 'KAIA/USDT', 'CELR/USDT', 'DYDX/USDT', 'ONE/USDT', 'QKC/USDT', 'GMX/USDT', 'TRB/USDT', 'HUMA/USDT', 'CETUS/USDT', 'BNB/USDC', 'TRX/USDT', 'RPL/USDT', 'CELO/USDT', 'XLM/USDC', 'BNB/USDT', 'OPEN/USDT', '0G/USDT', 'SUI/BTC', 'IMX/USDT', 'ACX/USDT', 'SUSHI/USDT', 'SAND/USDC', 'YGG/USDT', 'FXS/USDT', 'ZIL/USDT', 'JOE/USDT', 'DOLO/USDT', 'TNSR/USDT', 'DOGS/USDT', 'VOXEL/USDT', 'CATI/USDT', 'HBAR/USDC', 'NOM/USDT', 'GIGGLE/USDT', 'ZKC/USDT', 'XLM/BTC', 'MASK/USDT', 'SAND/USDT', 'NKN/USDT', 'LTC/USDT', 'W/USDT', '2Z/USDT', 'AAVE/USDC', 'PROM/USDT', 'TOWNS/USDT', 'POLYX/USDT', 'NEWT/USDT', 'LINEA/USDT', 'SAHARA/USDT', 'SFP/USDT', 'S/USDT', 'SUI/USDT', 'BABY/USDT', 'HEMI/USDT', 'FET/USDT', 'POWR/USDT', 'TWT/USDT', 'NOT/USDT', 'WLFI/USDT', 'LAYER/USDT', 'RSR/USDT', 'STRK/USDT', 'NEIRO/USDT', 'GALA/BTC', 'BLUR/USDT', 'DOGE/USDT', 'HMSTR/USDT', 'APT/USDC', 'FLOKI/USDT', 'SUI/USDC', 'APE/USDT', 'IO/USDT', 'CVX/USDT', 'BONK/USDC', 'OM/USDT', 'XEC/USDT', 'AAVE/BTC', 'HOME/USDT', 'ONDO/USDT', 'SUPER/USDT', 'VANRY/USDT', 'BIGTIME/USDT', 'AEVO/USDT', 'WIF/BTC', 'ACH/USDT', 'NEXO/USDT', 'VANA/USDT', 'ANKR/USDT', 'PYR/USDT', 'ME/USDT', 'LA/USDT', 'WIF/USDC', 'RESOLV/USDT', 'ORDI/USDT', 'SXT/USDT', 'DEXE/USDT', 'ICP/USDC', 'EDEN/USDT', 'TURBO/USDT', 'PNUT/USDT', 'JASMY/USDT', 'GPS/USDT', 'FORM/USDT', 'CRV/BTC', 'YFI/USDT']}}}",2025-11-04T22:05:56.163550
+"{'status_code': 200, 'ok': True, 'response': {'data': {'c2c2': ['POPCAT/USDT', 'VINE/USDT', 'VVV/USDT', 'AERO/USDT', 'ELF/USDT', 'SAFE/USDT', 'GOAT/USDT', 'SPX/USDT', 'PONKE/USDT', 'MOG/USDT', 'ATH/USDT', 'DRIFT/USDT', 'GIGA/USDT', 'REN/USDT', 'VRA/USDT', 'XYO/USDT', 'GRIFFAIN/USDT', 'XAUT/USDT', 'PERP/USDT', 'MEMEFI/USDT', 'HYPE/USDT', 'MYRIA/USDT', 'BCUT/USDT', 'GRASS/USDT', 'NPC/USDT', 'AERGO/USDT', 'FLR/USDT', 'ETH/USDT', 'SUNDOG/USDT', 'MELANIA/USDT', 'WAVES/USDT', 'XEM/USDT', 'ZORA/USDT', 'MIGGLES/USDT', 'CPOOL/USDT', 'BLAST/USDT', 'EUL/USDT', 'ORDER/USDT', 'HIPPO/USDT', 'PEAQ/USDT', 'CAT/USDT', 'X/USDT', 'AKT/USDT', 'OMG/USDT', 'CKB/USDT', 'MYRO/USDT', 'AI16Z/USDT', 'IP/USDT', 'BTC/USDT', 'TRAC/USDT', 'MNT/USDT', 'AITECH/USDT', 'AIOZ/USDT', 'MEW/USDT', 'HNT/USDT', 'SOL/USDT', 'FARTCOIN/USDT', 'BRETT/USDT', 'TEL/USDT', 'LIGHT/USDT', 'BAN/USDT', 'MOBILE/USDT', 'KAS/USDT', 'DEEP/USDT', 'TOSHI/USDT', 'COQ/USDT', 'MOODENG/USDT', 'CHILLGUY/USDT', 'DEGEN/USDT']}}}",2025-11-04T22:05:57.295588
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762274227787}}",2025-11-04T22:07:08.361388
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T22:07:09.458832
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762274388098}}",2025-11-04T22:09:48.669489
+"{'status_code': 422, 'ok': False, 'response': {'message': 'The input exchange value you provided for the field is not valid. Please check the documentation for valid values and try again'}}",2025-11-04T22:09:49.911077
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762274488656}}",2025-11-04T22:11:29.347303
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T22:11:31.168932
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762274791973}}",2025-11-04T22:16:32.542773
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T22:16:33.648093
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762275094518}}",2025-11-04T22:21:35.076891
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T22:21:36.384002
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762275396998}}",2025-11-04T22:26:37.567110
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T22:26:38.764712
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762275699432}}",2025-11-04T22:31:39.998510
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T22:31:41.284934
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762276002130}}",2025-11-04T22:36:42.706309
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T22:36:44.110625
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762276282330}}",2025-11-04T22:41:22.891705
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T22:41:24.045361
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762276563313}}",2025-11-04T22:46:03.866469
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T22:46:05.178756
+"{'status_code': 422, 'ok': False, 'response': {'message': 'The input exchange value you provided for the field is not valid. Please check the documentation for valid values and try again'}}",2025-11-04T22:46:56.279508
+"{'status_code': 422, 'ok': False, 'response': {'message': 'The input exchange value you provided for the field is not valid. Please check the documentation for valid values and try again'}}",2025-11-04T22:46:57.800408
+"{'status_code': 422, 'ok': False, 'response': {'message': 'The input exchange value you provided for the field is not valid. Please check the documentation for valid values and try again'}}",2025-11-04T22:46:59.086498
+"{'status_code': 422, 'ok': False, 'response': {'message': 'The input exchange value you provided for the field is not valid. Please check the documentation for valid values and try again'}}",2025-11-04T22:48:44.200977
+"{'status_code': 422, 'ok': False, 'response': {'message': 'The input exchange value you provided for the field is not valid. Please check the documentation for valid values and try again'}}",2025-11-04T22:48:45.348139
+"{'status_code': 422, 'ok': False, 'response': {'message': 'The input exchange value you provided for the field is not valid. Please check the documentation for valid values and try again'}}",2025-11-04T22:48:46.429493
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762276865934}}",2025-11-04T22:51:06.505237
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T22:51:07.783561
+"{'status_code': 200, 'ok': True, 'response': {'serverTime': 1762277168978}}",2025-11-04T22:56:09.541296
+"{'status_code': 422, 'ok': False, 'response': {'message': 'market is not supported'}}",2025-11-04T22:56:11.368387

@@ -1,0 +1,42 @@
+version: "3.8"
+
+services:
+  # Shared web image used for both equity & crypto (two instances)
+  crypto_service:
+    build: .
+    container_name: crypto_service
+    restart: unless-stopped
+    env_file:
+      - .env.crypto
+    volumes:
+      - ./app:/app:ro
+      - ./logs:/var/log/tradingapp
+    ports:
+      - "8081:8080"            # map host port 8081 -> container 8080 (crypto)
+    depends_on:
+      - redis
+
+  equity_service:
+    build: .
+    container_name: equity_service
+    restart: unless-stopped
+    env_file:
+      - .env.equity
+    volumes:
+      - ./app:/app:ro
+      - ./logs:/var/log/tradingapp
+    ports:
+      - "8082:8080"            # map host port 8082 -> container 8080 (equity)
+    depends_on:
+      - redis
+
+  # Optional Redis for caching / locks / rate-limiting
+  redis:
+    image: redis:7-alpine
+    container_name: trading_redis
+    restart: unless-stopped
+    volumes:
+      - redis_data:/data
+
+volumes:
+  redis_data:

@@ -1,0 +1,13 @@
+timestamp,module,message
+2025-11-02T22:13:14.099740,crypto_live,"BUY Signal - ETHUSDT
+Qty: 0.000000
+Price: $2450.50"
+2025-11-02T22:13:20.376373,crypto_live,"SELL Signal - ETHUSDT
+Qty: 0.000000
+Price: $2460.50"
+2025-11-02T22:18:56.955983,crypto_live,"BUY Signal - VIRTUALUSDT
+Qty: 0.000000
+Price: $2450.50"
+2025-11-02T22:19:03.945294,crypto_live,"SELL Signal - VIRTUALUSDT
+Qty: 0.000000
+Price: $2460.50"

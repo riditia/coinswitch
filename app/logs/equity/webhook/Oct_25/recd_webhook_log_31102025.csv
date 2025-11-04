@@ -1,0 +1,2 @@
+symbol,transactionType,quantity,price,exchangeSegment,productType,orderType,validity,afterMarketOrder,received_at,client_ip,correlationId,idempotencyKey,timestamp
+WIPRO,BUY,1.0,2560.0,NSE_EQ,MTF,LIMIT,DAY,False,2025-10-31T01:21:01.958897+00:00,127.0.0.1,cc2a67c7-359b-4aa8-8597-916f486bfdfb,71799f308f531a5fdb29a8dbb2d8dff657e7d553de2863a121207a2a026459e2,2025-10-31T06:51:01.958897

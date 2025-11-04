@@ -1,0 +1,3 @@
+transactionType,exchangeSegment,productType,orderType,validity,quantity,price,secret,received_at,client_ip,correlationId,idempotencyKey,timestamp
+BUY,NSE_EQ,MTF,LIMIT,DAY,1,2560.0,Amit@$$Pooja42401$$@,2025-10-30T13:53:21.686864+00:00,127.0.0.1,ef8d1495-fb1d-4ee1-9a7d-dacc99803694,,2025-10-30T19:23:21.690130
+BUY,NSE_EQ,MTF,LIMIT,DAY,1,2560.0,Amit@$$Pooja42401$$@,2025-10-30T17:51:10.994961+00:00,127.0.0.1,586da94c-0ab2-4783-98f9-f596651fed66,,2025-10-30T23:21:10.994961

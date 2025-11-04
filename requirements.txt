@@ -1,0 +1,42 @@
+# Python dependencies
+flask
+flask-cors
+python-dotenv
+requests
+pandas
+pandas-ta
+python-telegram-bot
+yfinance
+cryptography
+cleanpy
+PyYAML
+matplotlib
+numpy
+dotenv
+
+
+# Database
+flask-sqlalchemy
+flask-migrate
+psycopg2-binary # PostgreSQL driver
+
+# Task queue (optional, if you add async jobs later)
+celery[redis]
+
+# Production server
+gunicorn
+waitress
+
+# broker
+dhanhq
+
+#SCHEDULER
+apscheduler
+
+# Display on Terminal
+rich
+
+# Websocket
+python-socketio 
+python-engineio
+websocket-client
