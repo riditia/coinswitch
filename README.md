@@ -1,5 +1,5 @@
 ======================================================================
-CHECKING AVAILABLE COINS & EXCHANGES
+AVAILABLE COINS & EXCHANGES
 ======================================================================
 
 
@@ -8,11 +8,6 @@ CHECKING AVAILABLE COINS & EXCHANGES
 Available pairs: 372
 ETH pairs: ['ETH/INR', 'ETHFI/INR']
 Sample pairs: ['APT/INR', 'C98/INR', 'CHZ/INR', 'COQ/INR', 'JST/INR', 'MOBILE/INR', 'MOODENG/INR', 'OP/INR', '1MBABYDOGE/INR', 'CELR/INR']
-
-[WAZIRX]
-----------------------------------------------------------------------
-[2025-11-03 07:58:47,210] ERROR in coinswitch: [ERROR] HTTP 422: {"message":"Exchange or coin not supported"}
-Response: {'error': 'HTTP 422: {"message":"Exchange or coin not supported"}'}
 
 [C2C1]
 ----------------------------------------------------------------------
